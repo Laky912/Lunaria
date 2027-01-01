@@ -11,3 +11,16 @@
 9. Documentar origen y licencia/condiciones conocidas.
 
 No se ha generado ni importado ningún recurso de Higgsfield en esta rama. La primera generación estimada tiene un coste de 0,5 créditos y espera autorización específica.
+
+
+## Integración V3 — atlas generado
+
+Se generaron cinco hojas con Higgsfield: `village.png`, `player.png`, `npcs.png`, `cafe.png` e `icons.png` en `assets/generated/`. El juego usa el atlas transparente optimizado `assets/generated/lunaria-atlas.webp` (320 × 900 px), organizado en cinco paneles verticales de 320 × 180 px:
+
+- Y=0: aldea y edificios.
+- Y=180: personaje principal, cuadrícula de 5 × 4.
+- Y=360: habitantes y barista.
+- Y=540: mobiliario y módulos de cafetería.
+- Y=720: iconos de interfaz e inventario.
+
+`index.html` carga el atlas mediante una ruta relativa y lo dibuja en Canvas con suavizado desactivado. El atlas no requiere llamadas externas. La integración de todas las piezas del panel de cafetería e iconos y la validación individual de cada frame siguen pendientes.
