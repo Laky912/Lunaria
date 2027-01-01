@@ -169,7 +169,7 @@ step=function(dt){oldStepV3(dt);if(state.map==='cafe')updateCafe(dt)};
 
 /* Recursos visuales de Higgsfield: atlas transparente compartido. */
 const lunariaArt=new Image();
-lunariaArt.src='assets/generated/lunaria-atlas.png';
+lunariaArt.src='assets/generated/lunaria-atlas.webp';
 function drawAtlasSprite(sx,sy,sw,sh,dx,dy,dw,dh){
  if(!lunariaArt.complete||!lunariaArt.naturalWidth)return false;
  const smoothing=ctx.imageSmoothingEnabled;ctx.imageSmoothingEnabled=false;
@@ -179,10 +179,10 @@ const drawTownBaseArt=drawTown;
 drawTown=function(camx,camy){
  drawTownBaseArt(camx,camy);
  // Casas, comercio, cafetería y fuente extraídos del atlas de la aldea.
- drawAtlasSprite(8,8,106,94,130,115,190,150);
- drawAtlasSprite(224,8,104,94,1110,100,190,150);
- drawAtlasSprite(116,8,108,94,930,295,185,145);
- drawAtlasSprite(330,18,90,82,650,300,105,95);
+ drawAtlasSprite(8,8,76,68,130,115,190,150);
+ drawAtlasSprite(160,8,75,68,1110,100,190,150);
+ drawAtlasSprite(80,8,85,68,930,295,185,145);
+ drawAtlasSprite(235,18,65,52,650,300,105,95);
 };
 const drawNPCBaseArt=drawNPC;
 drawNPC=function(n,x,y,color){
@@ -203,7 +203,7 @@ drawPlayer=function(){
  const moving=route.length>0||Object.values(keys).some(Boolean)||Object.values(touch).some(Boolean);
  const col=moving?Math.floor(world.t*9)%5:2;
  drawShadow(state.x,state.y+10,14);
- drawAtlasSprite(col*(448/5),252+row*(252/4),448/5,252/4,state.x-31,state.y-49,62,59);
+ drawAtlasSprite(col*64,180+row*45,64,45,state.x-31,state.y-49,62,59);
 };
 
 newWorld();ui();draw();startMenu();last=performance.now();raf=requestAnimationFrame(frame);
