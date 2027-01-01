@@ -1,0 +1,19 @@
+name: Lunaria validation
+on:
+  push:
+    branches: [main, codex/lunaria-v2-production]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check inline JavaScript syntax
+        run: node scripts/check-inline-js.mjs
