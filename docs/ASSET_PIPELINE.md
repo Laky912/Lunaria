@@ -23,4 +23,4 @@ Se generaron cinco hojas con Higgsfield: `village.png`, `player.png`, `npcs.png`
 - Y=540: mobiliario y módulos de cafetería.
 - Y=720: iconos de interfaz e inventario.
 
-`index.html` carga el atlas mediante una ruta relativa y lo dibuja en Canvas con suavizado desactivado. El atlas no requiere llamadas externas. La integración de todas las piezas del panel de cafetería e iconos y la validación individual de cada frame siguen pendientes.
+`index.html` carga el atlas mediante una ruta relativa y lo dibuja en Canvas con suavizado desactivado. El atlas no requiere llamadas externas. Los iconos de bebidas y objetos ya se dibujan en el mostrador de la cafetería. La integración completa del mobiliario del panel de cafetería y la validación individual de cada frame siguen pendientes.
