@@ -34,7 +34,7 @@ La base actual es un RPG de un jugador en Canvas 2D. Incluye zonas exteriores, c
 
 ## Higgsfield y recursos
 
-Los prompts de producción están en `assets/higgsfield_prompts/`. La primera referencia visual de la aldea ya se ha generado con Higgsfield (0,5 créditos) y está documentada en `assets/concept-art/village-reference.md`. Es arte conceptual, no un tileset ni sprites funcionales; no se usa como dependencia del juego.
+Los prompts de producción están en `assets/higgsfield_prompts/`. Se han generado con Higgsfield cinco hojas de arte (aldea, personaje, habitantes, cafetería e iconos). Sus exportaciones están en `assets/generated/` y el atlas transparente `assets/generated/lunaria-atlas.webp` ya se carga dentro del juego para el personaje, NPC y edificios de la villa. El juego no depende de servicios externos para cargar estos recursos.
 
 ## Documentación
 
