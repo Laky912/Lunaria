@@ -166,5 +166,45 @@ canStand=function(x,y){
 const oldStepV3=step;
 step=function(dt){oldStepV3(dt);if(state.map==='cafe')updateCafe(dt)};
 
+
+/* Recursos visuales de Higgsfield: atlas transparente compartido. */
+const lunariaArt=new Image();
+lunariaArt.src='assets/generated/lunaria-atlas.png';
+function drawAtlasSprite(sx,sy,sw,sh,dx,dy,dw,dh){
+ if(!lunariaArt.complete||!lunariaArt.naturalWidth)return false;
+ const smoothing=ctx.imageSmoothingEnabled;ctx.imageSmoothingEnabled=false;
+ ctx.drawImage(lunariaArt,sx,sy,sw,sh,dx,dy,dw,dh);ctx.imageSmoothingEnabled=smoothing;return true;
+}
+const drawTownBaseArt=drawTown;
+drawTown=function(camx,camy){
+ drawTownBaseArt(camx,camy);
+ // Casas, comercio, cafetería y fuente extraídos del atlas de la aldea.
+ drawAtlasSprite(8,8,106,94,130,115,190,150);
+ drawAtlasSprite(224,8,104,94,1110,100,190,150);
+ drawAtlasSprite(116,8,108,94,930,295,185,145);
+ drawAtlasSprite(330,18,90,82,650,300,105,95);
+};
+const drawNPCBaseArt=drawNPC;
+drawNPC=function(n,x,y,color){
+ const crops={
+  Mara:[0,504,92,126],Ivo:[132,504,94,126],Lina:[0,630,92,122],Tilo:[132,630,94,122],
+  'Alma · Barista':[0,504,92,126]
+ };
+ const crop=crops[n];
+ if(!crop||!drawAtlasSprite(crop[0],crop[1],crop[2],crop[3],x-24,y-49,48,56)){drawNPCBaseArt(n,x,y,color);return}
+ ctx.fillStyle='#f4e8c9';ctx.font='12px Georgia';ctx.textAlign='center';ctx.fillText(n,x,y-55);
+ if(Math.hypot(state.x-x,state.y-y)<76){ctx.fillStyle='#171a16cc';ctx.fillRect(x-34,y-47,68,17);ctx.fillStyle='#f2e5b7';ctx.font='10px Georgia';ctx.fillText('[E] hablar',x,y-35)}
+};
+const drawPlayerBaseArt=drawPlayer;
+drawPlayer=function(){
+ if(!lunariaArt.complete||!lunariaArt.naturalWidth){drawPlayerBaseArt();return}
+ const ax=state.attackDir.x,ay=state.attackDir.y;
+ const row=ay>.45?0:ax<-.35?1:ax>.35?2:3;
+ const moving=route.length>0||Object.values(keys).some(Boolean)||Object.values(touch).some(Boolean);
+ const col=moving?Math.floor(world.t*9)%5:2;
+ drawShadow(state.x,state.y+10,14);
+ drawAtlasSprite(col*(448/5),252+row*(252/4),448/5,252/4,state.x-31,state.y-49,62,59);
+};
+
 newWorld();ui();draw();startMenu();last=performance.now();raf=requestAnimationFrame(frame);
 </script></body></html>
