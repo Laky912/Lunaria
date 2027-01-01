@@ -14,10 +14,10 @@ Los estados reflejan inspección de código, no sustituyen las pruebas interacti
 | Combate | IMPLEMENTADA SIN VALIDACIÓN COMPLETA | Ataque, habilidad, enemigos, daño y botín ya existían. |
 | Inventario/equipo | IMPLEMENTADA SIN VALIDACIÓN COMPLETA | Mochila, equipo y consumibles ya existían. |
 | Misiones | IMPLEMENTADA SIN VALIDACIÓN COMPLETA | Cadena de encargos y recompensas ya existentes. |
-| Interiores | PENDIENTE | No hay escenas interiores conectadas en la rama base. |
-| Cafetería/barista/clientes | PENDIENTE | No existe localización interior ni rutina de servicio. |
-| Rutinas de NPC | PENDIENTE | Los NPC principales permanecen en posiciones fijas. |
-| Arte final integrado | PENDIENTE | Renderizado procedural; prompts preparados, assets no generados. |
+| Interior de cafetería | IMPLEMENTADO SIN VALIDACIÓN COMPLETA | Se puede entrar desde la plaza; hay mobiliario, barra, mesas, salida y colisiones básicas. |
+| Cafetería/barista/clientes | PARCIAL | Alma atiende pedidos de infusión y café; tres clientes recorren asientos con rutinas sencillas. |
+| Rutinas de NPC | PARCIAL | Los clientes del café alternan entre mesas; los NPC de la plaza siguen fijos. |
+| Arte final integrado | PENDIENTE | El interior tiene mobiliario procedural; los cinco prompts Higgsfield aún necesitan generar y recortar assets finales. |
 | Audio | PENDIENTE | No se han integrado archivos de audio. |
 | Multijugador real | PENDIENTE | Sin servidor, autenticación ni sincronización. |
-| Pruebas de navegador | PENDIENTE | Deben ejecutarse según `docs/TEST_PLAN.md`. |
+| Pruebas de navegador | PENDIENTE | Sintaxis JavaScript validada; falta smoke test interactivo en navegador. |
