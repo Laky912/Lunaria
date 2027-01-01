@@ -1,0 +1,3 @@
+LUNARIA — CAFETERÍA Y MOBILIARIO
+
+Create a modular asset reference for a cosy fantasy village café in a top-down three-quarter pixel-art RPG. Include a timber counter, tea and coffee preparation station, shelves, cups, jars, menu board without readable text, tables, individual chairs, lamps, windows, plants and floor/wall modules. Keep furniture separate and readable, with consistent scale and light direction. Leave clear walking lanes from entrance to counter and seats. Warm wood and stone, natural colours and restrained lavender/indigo accents. No people, no text, no UI, no watermark. This is a reference board, not an automatically sliceable game atlas.
