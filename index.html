@@ -117,6 +117,8 @@ function drawCafe(){
  for(const x of [190,1130]){ctx.fillStyle='#4b5263';ctx.fillRect(x,85,115,75);ctx.fillStyle='#a7b4c5';ctx.fillRect(x+7,92,101,61);ctx.strokeStyle='#d8c59d';ctx.lineWidth=7;ctx.strokeRect(x,85,115,75);ctx.strokeRect(x+55,85,4,75);ctx.strokeRect(x,120,115,4)}
  ctx.fillStyle='#4b3329';ctx.fillRect(510,260,420,170);ctx.fillStyle='#9b6d4d';ctx.fillRect(520,270,400,145);ctx.fillStyle='#d1a36b';ctx.fillRect(520,270,400,18);ctx.fillStyle='#5b4436';ctx.fillRect(550,315,340,92);
  for(const x of [590,690,790]){ctx.fillStyle='#d8c6a1';ctx.fillRect(x,292,44,22)}
+ // Iconos generados para las bebidas y los objetos del mostrador.
+ drawAtlasSprite(0,720,64,45,596,286,28,28);drawAtlasSprite(64,720,64,45,696,286,28,28);drawAtlasSprite(256,720,64,45,796,286,28,28);
  ctx.fillStyle='#332b2b';ctx.fillRect(625,205,190,52);ctx.strokeStyle='#d7bd88';ctx.lineWidth=3;ctx.strokeRect(625,205,190,52);ctx.fillStyle='#f1dfb9';ctx.font='italic 20px Georgia';ctx.textAlign='center';ctx.fillText('Café de la Luna',720,238);
  for(const [x,y] of [[390,590],[500,700],[1010,600],[900,720]]){
   ctx.fillStyle='#5b4437';ctx.fillRect(x-34,y-24,68,48);ctx.fillStyle='#bd9468';ctx.fillRect(x-31,y-21,62,42);ctx.strokeStyle='#513c31';ctx.lineWidth=4;ctx.strokeRect(x-31,y-21,62,42);
