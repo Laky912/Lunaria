@@ -34,7 +34,7 @@ La base actual es un RPG de un jugador en Canvas 2D. Incluye zonas exteriores, c
 
 ## Higgsfield y recursos
 
-Los prompts de producción están en `assets/higgsfield_prompts/`. Todavía no se han importado recursos generados: la generación inicial estimada requiere 0,5 créditos y queda pendiente de autorización explícita. No se incluyen imágenes conceptuales como si fueran sprites funcionales.
+Los prompts de producción están en `assets/higgsfield_prompts/`. La primera referencia visual de la aldea ya se ha generado con Higgsfield (0,5 créditos) y está documentada en `assets/concept-art/village-reference.md`. Es arte conceptual, no un tileset ni sprites funcionales; no se usa como dependencia del juego.
 
 ## Documentación
 
