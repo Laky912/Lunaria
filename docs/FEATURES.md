@@ -17,7 +17,7 @@ Los estados reflejan inspección de código, no sustituyen las pruebas interacti
 | Interior de cafetería | IMPLEMENTADO SIN VALIDACIÓN COMPLETA | Se puede entrar desde la plaza; hay mobiliario, barra, mesas, salida y colisiones básicas. |
 | Cafetería/barista/clientes | PARCIAL | Alma atiende pedidos de infusión y café; tres clientes recorren asientos con rutinas sencillas. |
 | Rutinas de NPC | PARCIAL | Los clientes del café alternan entre mesas; los NPC de la plaza siguen fijos. |
-| Arte generado e integrado | PARCIAL | Cinco hojas Higgsfield generadas; atlas transparente integrado para personaje, NPC y edificios. Faltan más recortes, animaciones y sustitución completa del arte procedural. |
+| Arte generado e integrado | PARCIAL | Cinco hojas Higgsfield generadas; atlas transparente integrado para personaje, NPC, edificios e iconos del mostrador. Faltan más recortes, animaciones y sustitución completa del arte procedural. |
 | Audio | PENDIENTE | No se han integrado archivos de audio. |
 | Multijugador real | PENDIENTE | Sin servidor, autenticación ni sincronización. |
 | Pruebas de navegador | PENDIENTE | Sintaxis JavaScript validada; falta smoke test interactivo en navegador. |
