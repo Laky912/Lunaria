@@ -1,0 +1,3 @@
+LUNARIA — ICONOGRAFÍA DE JUEGO
+
+Create a consistent set of small pixel-art RPG UI icon references for Lunaria: moon tea, potion, herb, berry, crystal fragment, wood, stone, coin, map, quest marker, key, crafting material, inventory and settings. Each icon should have a clear silhouette, consistent padding, pixel density, outline and lighting. Natural colours with restrained lavender, violet and moon-gold accents. Plain or transparent background if supported. No labels, letters, numbers, UI mockup, watermark or decorative border. Reference sheet only; exact grid slicing will be done and checked separately.
